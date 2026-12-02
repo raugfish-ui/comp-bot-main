@@ -1,31 +1,23 @@
 # 2026/27 FRC CompBot Public
-Files published on 11/16/2026
-Created for AIM Academy WOLFPACK Robotics, team **5407**
+Files created and initially released on 11/16/2026
+Created for AIM Academy WOLFPACK Robotics, **5407**
 --------------------------------------------------------------------------------------------------
-Java based WPIlib FIRST Robotics code using command-based architecture.
-
-Drivetrain: YAGSL-based swerve drive.
-
-PathPlanner: Integrated AutoBuilder for autonomous routines.
-Constants: Centralized Constants.java managing motor IDs, current limits, and PID values.
+Java based WPIlib FIRST Robotics code using command based architecture.
 
 -------------------------------------------------------------------------------------------------
 
-Issues on Mac with running >WPIlib: simulate Robot Code
-  - Sim GUI crashes immediately upon launch.
-  - Seems to work as normal
-  - Issues connecting to the FIRST DriverStation (2027.0.0 alpha-8)
-      - No issues regarding FIRST DriverStation itself.
-      - Found to be a common issue while running FIRST DriverStation on MacOS, needs testing on a Windows Device.
+ 
 -------------------------------------------------------------------------------------------------
 
 
-
+<!-- Any time this is published to GitHub, you should update this -->
 ###### Edits published on Nov 18 2026
 
 
 
 -------------------------------------------------------------------------------------------------
+<!-- Any time this is published to GitHub, you should update this -->
+
 **Updated**
 - Climb.java
 - HorizontalReverseTransfer.java
@@ -40,6 +32,8 @@ Issues on Mac with running >WPIlib: simulate Robot Code
 - ShooterSubsystem.java
 - Robot.java
 -------------------------------------------------------------------------------------------------
+<!-- Any time this is published to GitHub, you should update this -->
+
 **Update Needed**
 - AutoBalanceCommand.java
 - AbsoluteDrive.java
