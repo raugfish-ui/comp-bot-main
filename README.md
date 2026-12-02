@@ -1,4 +1,4 @@
-# 2026-CompBot-Public
+# 2026/27 FRC CompBot Public
 Files published on 11/16/2026
 Created for AIM Academy WOLFPACK Robotics, team **5407**
 --------------------------------------------------------------------------------------------------
