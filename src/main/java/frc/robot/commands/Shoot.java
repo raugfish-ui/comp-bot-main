@@ -20,7 +20,6 @@ public class Shoot extends Command {
   }
 
   public Shoot(Command run) {
-    //TODO Auto-generated constructor stub
 }
 
 // Called when the command is initially scheduled. Set the rollers to the
